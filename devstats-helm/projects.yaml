@@ -4436,6 +4436,20 @@ projects:
     annotation_regexp: '^v\d+\.\d+\.0$'
     files_skip_pattern: '(^|/)_?(vendor|Godeps|_workspace)/'
     shared_db: allprj
+  agentregistry:
+    order: 269
+    name: 'agentregistry'
+    project_url: 'aregistry.ai'
+    status: Sandbox
+    command_line:
+      - agentregistry-dev
+    start_date: 2025-11-11T00:00:00Z
+    join_date: 2026-12-03T00:00:00Z
+    psql_db: agentregistry
+    main_repo: agentregistry-dev/agentregistry
+    annotation_regexp: '^v\d+\.\d+\.0$'
+    files_skip_pattern: '(^|/)_?(vendor|Godeps|_workspace)/'
+    shared_db: allprj
   opencontainers:
     order: 10001
     name: OCI
@@ -4784,7 +4798,7 @@ projects:
          kubestellar/hive,kubestellar/supervised-agent,praxis-proxy,ai-runway,agent-substrate,\
          openrl-dev,vmware-tanzu/vm-operator,vm-api,gvisor,agent-substrate-plugins,caipe-io,\
          matrixhub-ai,strimzi-incubator,dapr-sandbox,konveyor-ecosystem,kubeslice-ent,kairos-community,\
-         oscal-compass-demos,flatcar-hub,ai-openshell"
+         oscal-compass-demos,flatcar-hub,ai-openshell,agentregistry-dev"
     hist_command_line:
       - "kubernetes,kubernetes-client,kubernetes-incubator,kubernetes-helm,getsops,\
          kubernetes-graveyard,kubernetes-incubator-retired,kubernetes-sig-testing,\
@@ -4889,7 +4903,7 @@ projects:
          janoszen/ContainerSSH,janoszen/containerssh,weaveworks/kured,AkihiroSuda/lima,\
          vmware-tanzu/carvel,vmware-tanzu/carvel-kapp-controller,vmware-tanzu/carvel-kapp,\
          vmware-tanzu/carvel-ytt,vmware-tanzu/carvel-imgpkg,vmware-tanzu/carvel-kbld,\
-         vmware-tanzu/carvel-vendir,vmware-tanzu/carvel-kwt,\
+         vmware-tanzu/carvel-vendir,vmware-tanzu/carvel-kwt,agentregistry-dev,\
          vmware-tanzu/carvel-secretgen-controller,merbridge,kebe7jun/mepf,kebe7jun/mebpf,covexo,\
          anuvu/zot,google/ko,flant/werf,flant/dapp,flant,dapper,armosec/kubescape,openelb,\
          kinvolk/inspektor-gadget,clastix/capsule,clastix/capsule-proxy,\
