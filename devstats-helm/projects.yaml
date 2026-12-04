@@ -4444,7 +4444,7 @@ projects:
     command_line:
       - agentregistry-dev
     start_date: 2025-11-11T00:00:00Z
-    join_date: 2026-12-03T00:00:00Z
+    join_date: 2026-09-29T00:00:00Z
     psql_db: agentregistry
     main_repo: agentregistry-dev/agentregistry
     annotation_regexp: '^v\d+\.\d+\.0$'
