@@ -8,6 +8,7 @@ DevStats docker images: minimal (hourly cron job sync), full (provisioning/boots
 Create and remove docker images:
 
 - To create DevStats docker container images and publish them, use: `DOCKER_USER=... ./images/build_images.sh`.
+- The step-by-step procedure for a complete build (Rust and Go images, checks, roll-back) is in [BUILDING_IMAGES.md](BUILDING_IMAGES.md).
 - To drop local DevStats docker container images use: `DOCKER_USER=... ./images/remove_images.sh`.
 - You can add various flags to skip specific images like `SKIP_FULL=1`, `SKIP_MIN=1`, `SKIP_TEST=1`, `SKIP_PROD=1` see `images/build_images.sh`.
 - You can skip publishing to docker hub via `SKIP_PUSH=1`.
