@@ -934,7 +934,8 @@ projects:
     hist_command_line:
       - "kubevirt,k8snetworkplumbingwg/kubemacpool,\
          k8snetworkplumbingwg/multi-networkpolicy-iptables,\
-         k8snetworkplumbingwg/sriov-network-operator,nmstate/kubernetes-nmstate"
+         k8snetworkplumbingwg/sriov-network-operator,k8snetworkplumbingwg/ovs-cni,\
+         nmstate/kubernetes-nmstate"
     start_date: 2016-04-27T00:00:00Z
     join_date: 2019-09-06T00:00:00Z
     graduated_date: 2026-11-04T00:00:00Z
